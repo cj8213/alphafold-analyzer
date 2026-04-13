@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { nanoid } from './utils/nanoid';
 import Header from './components/Header';
 import JobSettings from './components/form/JobSettings';
@@ -143,6 +144,7 @@ export default function App() {
           {' '}local prediction pipeline · dialect: alphafold3 · version: 1
         </p>
       </footer>
+      <Analytics />
     </div>
   );
 }
